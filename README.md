@@ -7,6 +7,8 @@
 
 Open plugins for coding agents, one domain per plugin. `audio` makes finished, multi-voice audio on your own machine; `ui` designs, reviews and matches interfaces. Every skill is plain Markdown plus small dependency-free scripts.
 
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
+
 ## Contents
 
 - [Install](#install)
@@ -334,7 +336,7 @@ Licence texts and copyright notices are in [NOTICE](NOTICE), which also ships in
 
 ## Contributing and security
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md).
+See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md). To support the work, you can tip on [Ko-fi](https://ko-fi.com/laxsociety).
 
 ## License
 
