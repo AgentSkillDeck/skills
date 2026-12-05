@@ -9,6 +9,8 @@ Open plugins for coding agents, one domain per plugin. `audio` makes finished, m
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/laxsociety)
 
+Also from AgentSkillDeck: [Perch](https://agentskilldeck.github.io/perch/), a free 3D desktop pet for Mac, Windows and Linux.
+
 ## Contents
 
 - [Install](#install)
